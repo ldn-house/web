@@ -11,5 +11,5 @@ idiomatic_version_file_enable_tools = ["bun"]
 # is on PATH, following their `#!/usr/bin/env node` shebangs.
 node = "26.14.0"
 # Used by the deploy workflow's steps.
-gh = "2.106.0"
+gh = "2.106.1"
 jq = "1.8.2"
